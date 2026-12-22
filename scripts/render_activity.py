@@ -56,7 +56,7 @@ class CalendarParser(HTMLParser):
 
 
 def get(url, token=None):
-    headers = {"User-Agent": "GitHub profile-card renderer"}
+    headers = {"User-Agent": "GitHub profile-card renderer", "Accept-Language": "en-US"}
     if token:
         headers["Authorization"] = "Bearer " + token
     with urlopen(Request(url, headers=headers), timeout=25) as response:
