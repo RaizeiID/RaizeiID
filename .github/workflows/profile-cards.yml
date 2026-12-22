@@ -1,0 +1,41 @@
+name: Refresh public profile cards
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+      - name: Render public data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_activity.py "$GITHUB_REPOSITORY_OWNER" --output "$RUNNER_TEMP/cards"
+      - name: Publish to profile-data
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/profile-data:refs/remotes/origin/profile-data
+          git switch --detach origin/profile-data
+          files=(stats.svg languages.svg activity.svg snake-dark.svg snake-light.svg snake-static.svg)
+          for file in "${files[@]}"; do
+            install -m 644 "$RUNNER_TEMP/cards/$file" "$file"
+          done
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore: refresh public profile cards'
+          git push origin HEAD:refs/heads/profile-data
