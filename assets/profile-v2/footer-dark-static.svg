@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="68" viewBox="0 0 960 68" role="img" aria-labelledby="title">
+<title id="title">RAIZEI · PROYEK KOMUNITAS</title>
+<rect x="0.5" y="0.5" width="959" height="67" rx="12" fill="#16151a" stroke="#51333c"/>
+<path d="M687 35h43l9-8 11 16 13-24 12 16h24l9-7h120" fill="none" stroke="#51333c" stroke-width="2"/>
+<text x="24" y="43" fill="#fff2f3" font-family="ui-monospace, Consolas, monospace" font-size="23" font-weight="650" letter-spacing="0">RAIZEI · PROYEK KOMUNITAS</text>
+<circle cx="928" cy="28" r="11" fill="none" stroke="#ff7488" opacity=".35"></circle><circle cx="928" cy="28" r="4" fill="#ff7488"/>
+</svg>

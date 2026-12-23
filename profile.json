@@ -1,0 +1,74 @@
+{
+  "name": "RaizeiID",
+  "style": "tactical",
+  "eyebrow": "LOKALISASI KOMUNITAS",
+  "tagline": "GFL2 Global · Indonesia · Windows",
+  "terminal_id": "raizei / studio",
+  "prompt": "> whoami",
+  "terminal_line": "Lokalisasi, video, dan alat bantu pemain PC",
+  "status": [
+    [
+      "LOKALISASI",
+      "GFL2 Global ID"
+    ],
+    [
+      "ALAT WINDOWS",
+      "Toolkit & OCR"
+    ],
+    [
+      "KOMUNITAS",
+      "Raizei Links"
+    ]
+  ],
+  "technology": [
+    [
+      "DESKTOP",
+      "Python, PyQt5"
+    ],
+    [
+      "VISI",
+      "OpenCV, EasyOCR"
+    ],
+    [
+      "OTOMASI",
+      "PowerShell, Batch"
+    ],
+    [
+      "INFERENSI",
+      "NumPy, EasyOCR"
+    ],
+    [
+      "ANTARMUKA",
+      "Gradio"
+    ],
+    [
+      "TERJEMAHAN",
+      "Argos Translate"
+    ]
+  ],
+  "footer": "RAIZEI · PROYEK KOMUNITAS",
+  "themes": {
+    "dark": {
+      "base": "#16151a",
+      "panel": "#211a20",
+      "line": "#51333c",
+      "ink": "#fff2f3",
+      "dim": "#d1b6bd",
+      "accent": "#ff7488"
+    },
+    "light": {
+      "base": "#fff7f8",
+      "panel": "#fcedf0",
+      "line": "#e4bdc6",
+      "ink": "#351d24",
+      "dim": "#6f4954",
+      "accent": "#a12241"
+    }
+  },
+  "telemetry_accent": "#ff7488",
+  "featured_repositories": [
+    "GFL2-Bahasa-Indonesia-Global",
+    "GF2-ID-Toolkit",
+    "Snipping_Box_Translation"
+  ]
+}

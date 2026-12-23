@@ -160,7 +160,7 @@ def languages_card(totals):
     return svg(f"Bahasa teratas: {alt}", 154, body)
 
 
-def activity_card(days):
+def activity_card(days, featured):
     _, _, muted, border, accent = PALETTES["dark"]
     recent = days[-84:]
     weekly = [sum(count for _, count in recent[i:i + 7]) for i in range(0, 84, 7)]
@@ -178,7 +178,17 @@ def activity_card(days):
         body += f'<circle cx="{x}" cy="{y}" r="3.5" fill="{accent}"><title>{value}</title></circle>'
     body += text(recent[0][0].isoformat(), 33, 159, 13, muted)
     body += text(recent[-1][0].isoformat(), 726, 159, 13, muted, align="end")
-    return svg(f"Kontribusi per pekan: {', '.join(map(str, weekly))}", 176, body)
+    title = f"Kontribusi per pekan: {', '.join(map(str, weekly))}"
+    if not featured:
+        return svg(title, 176, body)
+    body += f'<path d="M25 181H735" stroke="{border}"/>'
+    body += text("AKTIVITAS PROYEK PILIHAN", 25, 207, 14, accent, 680)
+    for index, project in enumerate(featured):
+        y = 237 + 25 * index
+        last_push = (project.get("pushed_at") or "")[:10] or "belum tercatat"
+        body += text(project["name"], 25, y, 17, weight=650)
+        body += text(f"Push terakhir: {last_push} UTC", 734, y, 14, muted, align="end")
+    return svg(title + " dan push terakhir proyek pilihan", 232 + 25 * len(featured), body)
 
 
 def snake_card(days, tone, animated):
@@ -224,6 +234,13 @@ def render(login, output):
     parser.feed(get(f"https://github.com/users/{login}/contributions").decode("utf-8"))
     days = parser.calendar()
     repos = repositories(login)
+    config = json.loads((Path(__file__).resolve().parents[1] / "profile.json").read_text(encoding="utf-8"))
+    accent = config["telemetry_accent"]
+    if not re.fullmatch(r"#[0-9A-Fa-f]{6}", accent):
+        raise ValueError("Invalid profile telemetry color")
+    PALETTES["dark"] = (*PALETTES["dark"][:4], accent)
+    by_name = {entry["name"]: entry for entry in repos}
+    featured = [by_name[key] for key in config["featured_repositories"] if key in by_name]
     languages = Counter()
     with ThreadPoolExecutor(max_workers=4) as pool:
         paths = [f'/repos/{p["full_name"]}/languages' for p in repos]
@@ -232,7 +249,7 @@ def render(login, output):
     cards = {
         "stats.svg": stats_card(days, repos),
         "languages.svg": languages_card(languages),
-        "activity.svg": activity_card(days),
+        "activity.svg": activity_card(days, featured),
         "snake-dark.svg": snake_card(days, "dark", animated=True),
         "snake-light.svg": snake_card(days, "light", animated=True),
         "snake-static.svg": snake_card(days, "dark", animated=False),
