@@ -1,21 +1,30 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hero-dark.png">
-  <img src="assets/profile/hero-light.png" alt="RaizeiID · Lokalisasi komunitas dan alat bantu PC" width="1200">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/hero-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/hero-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/hero-dark.svg">
+  <img src="assets/profile-v2/hero-light.svg" alt="RaizeiID · GFL2 Global · Indonesia · Windows" width="960">
 </picture>
 
 # RaizeiID
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/typing-static.svg">
-  <img src="assets/profile/typing.svg" alt="Lokalisasi komunitas · GFL2 Global · PC" width="490">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/terminal-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/terminal-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/terminal-dark.svg">
+  <img src="assets/profile-v2/terminal-light.svg" alt="Lokalisasi, video, dan alat bantu pemain PC" width="960">
 </picture>
 
 Saya Raizei. Saya mengelola lokalisasi Bahasa Indonesia untuk **Girls’ Frontline 2: Exilium Global** dan membagikan alat bantu serta video untuk pemain PC.
 
-[Proyek pilihan](#proyek-pilihan) · [Teknologi](#teknologi) · [Aktivitas GitHub](#aktivitas-github)
+[Proyek pilihan](#proyek-pilihan) · [Teknologi](#teknologi) · [Aktivitas GitHub](#aktivitas-github) · [Repositori](https://github.com/RaizeiID?tab=repositories)
 
 [![YouTube Raizei](https://img.shields.io/badge/YouTube-Raizei-CB201D?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/Raizei)
 [![Discord Raizei Links](https://img.shields.io/badge/Discord-Raizei%20Links-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/v3fWj2baf)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/status-dark.svg">
+  <img src="assets/profile-v2/status-light.svg" alt="GFL2 Global ID, Toolkit & OCR, Raizei Links" width="960">
+</picture>
 
 ## Proyek pilihan
 
@@ -29,7 +38,10 @@ Saya Raizei. Saya mengelola lokalisasi Bahasa Indonesia untuk **Girls’ Frontli
 - **Desktop dan visi komputer** · PyQt5, OpenCV, EasyOCR, dan NumPy.
 - **Antarmuka dan terjemahan lokal** · Gradio dan Argos Translate.
 
-<img src="assets/profile/technology.svg" alt="Python, PowerShell, PyQt5, OpenCV, EasyOCR, Gradio" width="665">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/matrix-dark.svg">
+  <img src="assets/profile-v2/matrix-light.svg" alt="Python, PyQt5, OpenCV, EasyOCR, PowerShell, Batch, NumPy, EasyOCR, Gradio, Argos Translate" width="960">
+</picture>
 
 ## Aktivitas GitHub
 
@@ -54,3 +66,10 @@ Saya Raizei. Saya mengelola lokalisasi Bahasa Indonesia untuk **Girls’ Frontli
 </picture>
 
 [Kalender kontribusi GitHub](https://github.com/RaizeiID#contribution-graph) · [Versi statis](https://raw.githubusercontent.com/RaizeiID/RaizeiID/profile-data/snake-static.svg)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/footer-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/footer-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/footer-dark.svg">
+  <img src="assets/profile-v2/footer-light.svg" alt="RAIZEI · PROYEK KOMUNITAS" width="960">
+</picture>

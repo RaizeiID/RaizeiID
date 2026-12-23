@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title">
+<title id="title">DESKTOP — Python, PyQt5 · VISI — OpenCV, EasyOCR · OTOMASI — PowerShell, Batch · INFERENSI — NumPy, EasyOCR · ANTARMUKA — Gradio · TERJEMAHAN — Argos Translate</title>
+<rect x="0.5" y="0.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M17.0 16h278.0" stroke="#a12241" opacity=".45"/>
+<text x="17.0" y="48" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">DESKTOP</text>
+<text x="17.0" y="78" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Python, PyQt5</text>
+<rect x="324.5" y="0.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M341.0 16h278.0" stroke="#a12241" opacity=".45"/>
+<text x="341.0" y="48" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">VISI</text>
+<text x="341.0" y="78" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">OpenCV, EasyOCR</text>
+<rect x="648.5" y="0.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M665.0 16h278.0" stroke="#a12241" opacity=".45"/>
+<text x="665.0" y="48" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">OTOMASI</text>
+<text x="665.0" y="78" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">PowerShell, Batch</text>
+<rect x="0.5" y="112.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M17.0 128h278.0" stroke="#a12241" opacity=".45"/>
+<text x="17.0" y="160" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">INFERENSI</text>
+<text x="17.0" y="190" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">NumPy, EasyOCR</text>
+<rect x="324.5" y="112.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M341.0 128h278.0" stroke="#a12241" opacity=".45"/>
+<text x="341.0" y="160" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">ANTARMUKA</text>
+<text x="341.0" y="190" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Gradio</text>
+<rect x="648.5" y="112.5" width="311.0" height="98" rx="10" fill="#fcedf0" stroke="#e4bdc6"/>
+<path d="M665.0 128h278.0" stroke="#a12241" opacity=".45"/>
+<text x="665.0" y="160" fill="#a12241" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">TERJEMAHAN</text>
+<text x="665.0" y="190" fill="#351d24" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Argos Translate</text>
+</svg>
