@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" role="img" aria-labelledby="title description">
+<title id="title">Language Matrix</title><desc id="description">Python: 3 repositories, 98.5% of bytes, dominant in 3; Batchfile: 2 repositories, 1.4% of bytes, dominant in 0; PowerShell: 1 repositories, &lt;0.1% of bytes, dominant in 0; JavaScript: 1 repositories, &lt;0.1% of bytes, dominant in 0</desc>
+<rect x=".5" y=".5" width="359" height="249" rx="8" fill="#F3F7F6" stroke="#CBD9D6"/>
+<g font-family="ui-monospace, Consolas, monospace" fill="#152129">
+<text x="16" y="26" font-size="13" font-weight="650" text-anchor="start">Language</text>
+<text x="253" y="26" font-size="13" font-weight="500" text-anchor="end" fill="#456069">Repos</text>
+<text x="344" y="26" font-size="13" font-weight="500" text-anchor="end" fill="#456069">Byte share</text>
+<path d="M16 39H344" stroke="#CBD9D6"/>
+<text x="16" y="64" font-size="14" font-weight="650" text-anchor="start">Python</text>
+<text x="253" y="64" font-size="14" font-weight="650" text-anchor="end">3</text>
+<text x="344" y="64" font-size="14" font-weight="500" text-anchor="end" fill="#456069">98.5%</text>
+<rect x="16" y="72" width="237" height="3" rx="1.5" fill="#CBD9D6"/>
+<rect x="16" y="72" width="237.000" height="3" rx="1.5" fill="#16645B"/>
+<text x="16" y="104" font-size="14" font-weight="650" text-anchor="start">Batchfile</text>
+<text x="253" y="104" font-size="14" font-weight="650" text-anchor="end">2</text>
+<text x="344" y="104" font-size="14" font-weight="500" text-anchor="end" fill="#456069">1.4%</text>
+<rect x="16" y="112" width="237" height="3" rx="1.5" fill="#CBD9D6"/>
+<rect x="16" y="112" width="158.000" height="3" rx="1.5" fill="#16645B"/>
+<text x="16" y="144" font-size="14" font-weight="650" text-anchor="start">PowerShell</text>
+<text x="253" y="144" font-size="14" font-weight="650" text-anchor="end">1</text>
+<text x="344" y="144" font-size="14" font-weight="500" text-anchor="end" fill="#456069">&lt;0.1%</text>
+<rect x="16" y="152" width="237" height="3" rx="1.5" fill="#CBD9D6"/>
+<rect x="16" y="152" width="79.000" height="3" rx="1.5" fill="#16645B"/>
+<text x="16" y="184" font-size="14" font-weight="650" text-anchor="start">JavaScript</text>
+<text x="253" y="184" font-size="14" font-weight="650" text-anchor="end">1</text>
+<text x="344" y="184" font-size="14" font-weight="500" text-anchor="end" fill="#456069">&lt;0.1%</text>
+<rect x="16" y="192" width="237" height="3" rx="1.5" fill="#CBD9D6"/>
+<rect x="16" y="192" width="79.000" height="3" rx="1.5" fill="#16645B"/>
+<path d="M16 216H344" stroke="#CBD9D6"/>
+<text x="16" y="238" font-size="13" font-weight="500" text-anchor="start" fill="#456069">3 source repos</text>
+<text x="344" y="238" font-size="13" font-weight="500" text-anchor="end" fill="#456069">2026-12-24</text>
+</g></svg>
