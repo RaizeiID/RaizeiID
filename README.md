@@ -1,11 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3/identity/mark-dark.svg">
-  <img align="right" width="128" height="128" src="assets/profile-v3/identity/mark-light.svg" alt="">
-</picture>
-
 `$ whoami`
 
 # RAIZEI
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3/identity/mark-dark.svg">
+  <img align="right" width="112" height="112" src="assets/profile-v3/identity/mark-light.svg" alt="">
+</picture>
 
 **Content Creator · Modder · Trainer**
 
