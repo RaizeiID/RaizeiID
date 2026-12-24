@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="288" viewBox="0 0 920 288">
+<title>Raizei / Leva Terminal</title>
+<rect width="920" height="288" rx="9" fill="#111722"/>
+<path transform="translate(32 24) scale(1)" d="M0 36V0H23L28 5V15L23 20H2M15 20L29 36 M39 36L51 0H58L70 36M45 23H64 M81 0H105M93 0V36M81 36H105 M118 0H146L118 36H146 M184 0H159V36H184M159 17H179 M197 0H221M209 0V36M197 36H221" fill="none" stroke="#E5E8F0" stroke-width="5" stroke-linejoin="bevel"/>
+<text x="30" y="89" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="15" font-weight="600" fill="#DCC9D0">CONTENT CREATOR / MODDER / TRAINER</text>
+<path d="M30 105H890" stroke="#514650"/>
+<path d="M30 105h56" stroke="#DCC9D0" stroke-width="2"/>
+<text x="755" y="46" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="15" font-weight="600" fill="#DCC9D0">LEVA TERMINAL</text>
+<path d="M510 73h110l8-7 7 13 8-30 8 38 7-14h232" stroke="#514650" fill="none" stroke-width="2"/>
+<text x="30" y="136" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#DCC9D0">$ whoami</text>
+<text x="30" y="159" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#E5E8F0">Raizei</text>
+<text x="30" y="192" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="600" fill="#DCC9D0">$ cat identity.conf</text>
+<text x="30" y="218" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#A7A7B5">name</text>
+<text x="86.0" y="218" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#E5E8F0">: raizei</text>
+<text x="30" y="240" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#A7A7B5">role</text>
+<text x="86.0" y="240" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#E5E8F0">: flexible</text>
+<text x="30" y="262" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#A7A7B5">mode</text>
+<text x="86.0" y="262" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="400" fill="#E5E8F0">: saving energy</text>
+<rect class="cursor" x="239.6" y="250" width="7" height="14" fill="#DCC9D0"/>
+<g transform="translate(715 195) scale(1.14)">
+<ellipse cy="57" rx="81" ry="5" fill="#514650"/>
+<g class="sleep">
+<path d="M-61 34V-10H-55V-52H-43V-42H-32V-31H-21V-23H21V-31H32V-42H43V-52H55V-10H61V34H51V45H-51V34Z" fill="#DCC9D0"/>
+<path d="M-48 0H-40V-7H40V0H48V25H40V32H-40V25H-48Z" fill="#090D16"/>
+<path d="M-34 9v5h17V9M17 9v5h17V9M-6 20h12" fill="none" stroke="#DCC9D0" stroke-width="4"/>
+<path d="M-69 0v24h9V0zm129 0v24h9V0zM-41 38v15h21V38zm61 0v15h21V38z" fill="#E5E8F0"/>
+<text x="66" y="-30" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="18" font-weight="700" fill="#A7A7B5">z</text>
+<text x="83" y="-48" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="23" font-weight="700" fill="#DCC9D0">Z</text>
+</g></g>
+</svg>

@@ -1,4 +1,4 @@
-name: Profile V3 data
+name: Profile V4 data
 
 on:
   pull_request:
@@ -7,8 +7,8 @@ on:
       - '.github/workflows/profile-v3-data.yml'
       - 'scripts/render_activity.py'
       - 'scripts/render_profile_v3.py'
-      - 'assets/profile-v3/language-matrix/**'
-      - 'assets/profile-v3/telemetry/**'
+      - 'scripts/v4_data.py'
+      - 'assets/profile-v4/**'
   schedule:
     - cron: '41 4 * * *'
   workflow_dispatch:
@@ -25,7 +25,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Verify the checked-in snapshot offline
-        run: python3 -B scripts/render_profile_v3.py --check
+        run: python3 -B scripts/v4_data.py --check
 
   refresh:
     needs: verify
@@ -38,7 +38,7 @@ jobs:
     permissions:
       contents: write
     concurrency:
-      group: profile-v3-data-refresh
+      group: profile-v4-data-refresh
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -46,17 +46,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 -B scripts/render_profile_v3.py
-          python3 -B scripts/render_profile_v3.py --check
-      - name: Publish only generated V3 assets
+          python3 -B scripts/v4_data.py
+          python3 -B scripts/v4_data.py --check
+      - name: Publish only generated V4 assets
         env:
           TARGET_REF: ${{ github.ref }}
         run: |
-          git add -- assets/profile-v3/language-matrix/*.svg assets/profile-v3/telemetry/*.svg assets/profile-v3/telemetry/public-snapshot.json
+          git add -- assets/profile-v4/dashboard/*.svg assets/profile-v4/snake/*.svg assets/profile-v4/data/public-snapshot.json
           if git diff --cached --quiet; then
             exit 0
           fi
           git -c user.name='github-actions[bot]' \
               -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-              commit -m 'chore(profile): refresh public V3 data'
+              commit -m 'chore(profile): refresh public V4 data'
           git push origin "HEAD:$TARGET_REF"

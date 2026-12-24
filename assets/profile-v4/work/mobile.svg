@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="342" height="739" viewBox="0 0 342 739">
+<title>How I Work / Toolchain</title>
+<rect width="342" height="739" rx="9" fill="#111722"/>
+<text x="14" y="30" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="16" font-weight="700" fill="#DCC9D0">HOW I WORK</text>
+<text x="14" y="60" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="13" font-weight="400" fill="#DCC9D0">01</text>
+<text x="44" y="60" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#E5E8F0">AI-Assisted Problem Solving</text>
+<text x="14" y="81" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">I use AI to break down complex tasks and</text>
+<text x="14" y="102" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">solve problems more efficiently.</text>
+<text x="14" y="123" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">Saya menggunakan AI untuk mengurai tugas</text>
+<text x="14" y="144" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">kompleks dan menyelesaikan masalah dengan</text>
+<text x="14" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">lebih efisien.</text>
+<text x="14" y="197" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="13" font-weight="400" fill="#DCC9D0">02</text>
+<text x="44" y="197" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#E5E8F0">Build, Review, Refine</text>
+<text x="14" y="218" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">I build workflows and translations with</text>
+<text x="14" y="239" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">AI, then review, correct, and refine the</text>
+<text x="14" y="260" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">results.</text>
+<text x="14" y="281" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">Saya membangun workflow dan terjemahan</text>
+<text x="14" y="302" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">dengan bantuan AI, kemudian meninjau dan</text>
+<text x="14" y="323" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">memperbaiki hasilnya.</text>
+<text x="14" y="355" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="13" font-weight="400" fill="#DCC9D0">03</text>
+<text x="44" y="355" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="14" font-weight="700" fill="#E5E8F0">Learn by Taking Things Apart</text>
+<text x="14" y="376" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">I rely on AI to understand complex</text>
+<text x="14" y="397" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">concepts and study how systems work</text>
+<text x="14" y="418" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#E5E8F0">through reverse engineering.</text>
+<text x="14" y="439" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">Saya mengandalkan AI untuk memahami</text>
+<text x="14" y="460" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">konsep rumit dan mempelajari cara kerja</text>
+<text x="14" y="481" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#A7A7B5">sistem melalui reverse engineering.</text>
+<path d="M14 501H328" stroke="#514650"/>
+<text x="14" y="531" font-family="Cascadia Mono,Consolas,DejaVu Sans Mono,monospace" font-size="15" font-weight="700" fill="#DCC9D0">TOOLCHAIN</text>
+<rect x="14" y="547" rx="6" width="30" height="30" stroke="#514650" fill="#090D16"/>
+<path transform="translate(14 547)" d="M4 5H26V25H4ZM4 11H26M10 11V25" stroke="#DCC9D0" fill="none" stroke-width="1.6"/>
+<text x="53" y="567" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#E5E8F0">PyQt5 Â· Gradio</text>
+<rect x="14" y="583" rx="6" width="30" height="30" stroke="#514650" fill="#090D16"/>
+<path transform="translate(14 583)" d="M3 15Q15 -1 27 15Q15 31 3 15ZM11 15a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" stroke="#DCC9D0" fill="none" stroke-width="1.6"/>
+<text x="53" y="603" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#E5E8F0">OpenCV Â· EasyOCR</text>
+<rect x="14" y="619" rx="6" width="30" height="30" stroke="#514650" fill="#090D16"/>
+<path transform="translate(14 619)" d="M5 9L15 4L25 9V21L15 26L5 21ZM5 9L15 14L25 9M15 14V26" stroke="#DCC9D0" fill="none" stroke-width="1.6"/>
+<text x="53" y="639" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#E5E8F0">NumPy</text>
+<rect x="14" y="655" rx="6" width="30" height="30" stroke="#514650" fill="#090D16"/>
+<path transform="translate(14 655)" d="M5 15a10 10 0 1 0 20 0a10 10 0 1 0 -20 0M12 10L20 15L12 20Z" stroke="#DCC9D0" fill="none" stroke-width="1.6"/>
+<text x="53" y="675" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#E5E8F0">GitHub Actions</text>
+<rect x="14" y="691" rx="6" width="30" height="30" stroke="#514650" fill="#090D16"/>
+<path transform="translate(14 691)" d="M9 6V24M9 18Q21 18 21 9M6 5h6v4H6ZM18 5h6v4h-6ZM6 22h6v4H6Z" stroke="#DCC9D0" fill="none" stroke-width="1.6"/>
+<text x="53" y="711" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="500" fill="#E5E8F0">Git Â· VS Code</text>
+</svg>
