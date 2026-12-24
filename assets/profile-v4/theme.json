@@ -1,0 +1,20 @@
+{
+  "background": "#090D16",
+  "surface": "#111722",
+  "surface_secondary": "#1D2330",
+  "primary": "#DCC9D0",
+  "secondary": "#B3A5A9",
+  "highlight": "#F3E6E9",
+  "muted": "#A7A7B5",
+  "text": "#E5E8F0",
+  "border": "#514650",
+  "hair": {
+    "dominant": "#B3A5A9",
+    "midtone": "#998A8E",
+    "highlight": "#C7C0C1",
+    "shadow": "#443638",
+    "secondary": "#7A6A6D"
+  },
+  "snake": {"head": "#FF334F", "body": "#EE183D", "tail": "#B91235"},
+  "contribution_grid": ["#070E20", "#101D39", "#132B62", "#173B8E", "#194AB6", "#2559CA"]
+}
