@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270" role="img" aria-labelledby="title description">
+<title id="title">Signal Telemetry</title><desc id="description">Contributions: 48, Source repos: 3, Stars received: 1, Current streak: 2d, Longest streak: 3d, Languages: 4. Weekly counts, oldest first: 0, 5, 6, 1, 0, 0, 0, 1, 0, 0, 0, 22</desc>
+<rect x=".5" y=".5" width="359" height="269" rx="8" fill="#111820" stroke="#31424B"/>
+<g font-family="ui-monospace, Consolas, monospace" fill="#E6EDF3">
+<text x="16" y="36" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">48</text>
+<text x="16" y="55" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Contributions</text>
+<text x="127" y="36" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">3</text>
+<text x="127" y="55" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Source repos</text>
+<text x="238" y="36" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">1</text>
+<text x="238" y="55" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Stars received</text>
+<text x="16" y="90" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">2d</text>
+<text x="16" y="109" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Current streak</text>
+<text x="127" y="90" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">3d</text>
+<text x="127" y="109" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Longest streak</text>
+<text x="238" y="90" font-size="22" font-weight="700" text-anchor="start" fill="#8CD7C3">4</text>
+<text x="238" y="109" font-size="12" font-weight="500" text-anchor="start" fill="#A8BBC2">Languages</text>
+<path d="M16 126H344" stroke="#31424B"/>
+<text x="16" y="151" font-size="14" font-weight="650" text-anchor="start">Weekly contributions</text>
+<text x="344" y="151" font-size="13" font-weight="500" text-anchor="end" fill="#A8BBC2">12 weeks</text>
+<path d="M28 175H325" stroke="#31424B"/>
+<path d="M28 202H325" stroke="#31424B"/>
+<path d="M28 229H325" stroke="#31424B"/>
+<polygon points="28,229 28,229.0 55,216.73 82,214.27 109,226.55 136,229.0 163,229.0 190,229.0 217,226.55 244,229.0 271,229.0 298,229.0 325,175.0 325,229" fill="#8CD7C3" opacity=".15"/>
+<polyline points="28,229.0 55,216.73 82,214.27 109,226.55 136,229.0 163,229.0 190,229.0 217,226.55 244,229.0 271,229.0 298,229.0 325,175.0" fill="none" stroke="#8CD7C3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="28" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="55" cy="216.73" r="2.4" fill="#8CD7C3"><title>5</title></circle>
+<circle cx="82" cy="214.27" r="2.4" fill="#8CD7C3"><title>6</title></circle>
+<circle cx="109" cy="226.55" r="2.4" fill="#8CD7C3"><title>1</title></circle>
+<circle cx="136" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="163" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="190" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="217" cy="226.55" r="2.4" fill="#8CD7C3"><title>1</title></circle>
+<circle cx="244" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="271" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="298" cy="229.0" r="2.4" fill="#8CD7C3"><title>0</title></circle>
+<circle cx="325" cy="175.0" r="2.4" fill="#8CD7C3"><title>22</title></circle>
+<text x="16" y="254" font-size="13" font-weight="500" text-anchor="start" fill="#A8BBC2">2026-10-02</text>
+<text x="344" y="254" font-size="13" font-weight="500" text-anchor="end" fill="#A8BBC2">2026-12-24</text>
+</g></svg>
