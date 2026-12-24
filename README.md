@@ -4,16 +4,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v3/identity/mark-dark.svg">
-  <img align="right" width="112" height="112" src="assets/profile-v3/identity/mark-light.svg" alt="">
+  <img align="right" width="104" height="104" src="assets/profile-v3/identity/mark-light.svg" alt="">
 </picture>
 
 **Content Creator · Modder · Trainer**
 
-```text
-name  : raizei
-role  : flexible
-mode  : saving energy
-```
+<p>
+  <code>name&nbsp;&nbsp;: raizei</code><br>
+  <code>role&nbsp;&nbsp;: flexible</code><br>
+  <code>mode&nbsp;&nbsp;: saving energy</code>
+</p>
 
 [YouTube](https://www.youtube.com/c/Raizei) · [Discord](https://discord.gg/v3fWj2baf) · [Repositories](https://github.com/RaizeiID?tab=repositories)
 
