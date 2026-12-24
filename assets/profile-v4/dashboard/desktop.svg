@@ -39,7 +39,7 @@
 <text x="934" y="34" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-24</text>
 <path d="M506 49L934 49" stroke="#514650"/>
 <text x="506" y="80" font-size="14" font-weight="500" text-anchor="start" fill="#A7A7B5">Contributions</text>
-<text x="710" y="80" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">55</text>
+<text x="710" y="80" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">58</text>
 <text x="729" y="80" font-size="14" font-weight="500" text-anchor="start" fill="#A7A7B5">Active days</text>
 <text x="933" y="80" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">16</text>
 <text x="506" y="120" font-size="14" font-weight="500" text-anchor="start" fill="#A7A7B5">Source repos</text>
@@ -53,7 +53,7 @@
 <text x="506" y="200" font-size="14" font-weight="500" text-anchor="start" fill="#A7A7B5">Stars</text>
 <text x="710" y="200" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">1</text>
 <text x="729" y="200" font-size="14" font-weight="500" text-anchor="start" fill="#A7A7B5">Last 7 days</text>
-<text x="933" y="200" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">29</text>
+<text x="933" y="200" font-size="21" font-weight="700" text-anchor="end" fill="#E5E8F0">32</text>
 <path d="M26 239L934 239" stroke="#514650"/>
 <text x="26" y="271" font-size="16" font-weight="700" text-anchor="start" fill="#DCC9D0">Weekly contributions</text>
 <text x="934" y="271" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">52 WEEKS</text>
@@ -61,19 +61,19 @@
 <path d="M26 341L934 341" stroke="#514650"/>
 <path d="M26 317L934 317" stroke="#514650"/>
 <path d="M26 293L934 293" stroke="#514650"/>
-<polygon points="26,365 26.00,365.00 43.80,365.00 61.61,365.00 79.41,365.00 97.22,365.00 115.02,365.00 132.82,365.00 150.63,365.00 168.43,365.00 186.24,365.00 204.04,365.00 221.84,365.00 239.65,365.00 257.45,365.00 275.25,365.00 293.06,360.03 310.86,365.00 328.67,365.00 346.47,365.00 364.27,365.00 382.08,365.00 399.88,362.52 417.69,360.03 435.49,365.00 453.29,365.00 471.10,365.00 488.90,365.00 506.71,365.00 524.51,365.00 542.31,362.52 560.12,350.10 577.92,362.52 595.73,365.00 613.53,365.00 631.33,365.00 649.14,365.00 666.94,365.00 684.75,365.00 702.55,365.00 720.35,365.00 738.16,365.00 755.96,352.59 773.76,350.10 791.57,362.52 809.37,365.00 827.18,365.00 844.98,365.00 862.78,362.52 880.59,365.00 898.39,365.00 916.20,365.00 934.00,293.00 934,365" fill="#DCC9D0" fill-opacity=".14"/>
-<polyline points="26.00,365.00 43.80,365.00 61.61,365.00 79.41,365.00 97.22,365.00 115.02,365.00 132.82,365.00 150.63,365.00 168.43,365.00 186.24,365.00 204.04,365.00 221.84,365.00 239.65,365.00 257.45,365.00 275.25,365.00 293.06,360.03 310.86,365.00 328.67,365.00 346.47,365.00 364.27,365.00 382.08,365.00 399.88,362.52 417.69,360.03 435.49,365.00 453.29,365.00 471.10,365.00 488.90,365.00 506.71,365.00 524.51,365.00 542.31,362.52 560.12,350.10 577.92,362.52 595.73,365.00 613.53,365.00 631.33,365.00 649.14,365.00 666.94,365.00 684.75,365.00 702.55,365.00 720.35,365.00 738.16,365.00 755.96,352.59 773.76,350.10 791.57,362.52 809.37,365.00 827.18,365.00 844.98,365.00 862.78,362.52 880.59,365.00 898.39,365.00 916.20,365.00 934.00,293.00" stroke="#DCC9D0" stroke-width="2" stroke-linejoin="round" fill="none"/>
-<circle cx="293.06" cy="360.03" r="2.4" fill="#F3E6E9"><title>2</title></circle>
-<circle cx="399.88" cy="362.52" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="417.69" cy="360.03" r="2.4" fill="#F3E6E9"><title>2</title></circle>
-<circle cx="542.31" cy="362.52" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="560.12" cy="350.10" r="2.4" fill="#F3E6E9"><title>6</title></circle>
-<circle cx="577.92" cy="362.52" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="755.96" cy="352.59" r="2.4" fill="#F3E6E9"><title>5</title></circle>
-<circle cx="773.76" cy="350.10" r="2.4" fill="#F3E6E9"><title>6</title></circle>
-<circle cx="791.57" cy="362.52" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="862.78" cy="362.52" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="934.00" cy="293.00" r="2.4" fill="#F3E6E9"><title>29</title></circle>
+<polygon points="26,365 26.00,365.00 43.80,365.00 61.61,365.00 79.41,365.00 97.22,365.00 115.02,365.00 132.82,365.00 150.63,365.00 168.43,365.00 186.24,365.00 204.04,365.00 221.84,365.00 239.65,365.00 257.45,365.00 275.25,365.00 293.06,360.50 310.86,365.00 328.67,365.00 346.47,365.00 364.27,365.00 382.08,365.00 399.88,362.75 417.69,360.50 435.49,365.00 453.29,365.00 471.10,365.00 488.90,365.00 506.71,365.00 524.51,365.00 542.31,362.75 560.12,351.50 577.92,362.75 595.73,365.00 613.53,365.00 631.33,365.00 649.14,365.00 666.94,365.00 684.75,365.00 702.55,365.00 720.35,365.00 738.16,365.00 755.96,353.75 773.76,351.50 791.57,362.75 809.37,365.00 827.18,365.00 844.98,365.00 862.78,362.75 880.59,365.00 898.39,365.00 916.20,365.00 934.00,293.00 934,365" fill="#DCC9D0" fill-opacity=".14"/>
+<polyline points="26.00,365.00 43.80,365.00 61.61,365.00 79.41,365.00 97.22,365.00 115.02,365.00 132.82,365.00 150.63,365.00 168.43,365.00 186.24,365.00 204.04,365.00 221.84,365.00 239.65,365.00 257.45,365.00 275.25,365.00 293.06,360.50 310.86,365.00 328.67,365.00 346.47,365.00 364.27,365.00 382.08,365.00 399.88,362.75 417.69,360.50 435.49,365.00 453.29,365.00 471.10,365.00 488.90,365.00 506.71,365.00 524.51,365.00 542.31,362.75 560.12,351.50 577.92,362.75 595.73,365.00 613.53,365.00 631.33,365.00 649.14,365.00 666.94,365.00 684.75,365.00 702.55,365.00 720.35,365.00 738.16,365.00 755.96,353.75 773.76,351.50 791.57,362.75 809.37,365.00 827.18,365.00 844.98,365.00 862.78,362.75 880.59,365.00 898.39,365.00 916.20,365.00 934.00,293.00" stroke="#DCC9D0" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="293.06" cy="360.50" r="2.4" fill="#F3E6E9"><title>2</title></circle>
+<circle cx="399.88" cy="362.75" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="417.69" cy="360.50" r="2.4" fill="#F3E6E9"><title>2</title></circle>
+<circle cx="542.31" cy="362.75" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="560.12" cy="351.50" r="2.4" fill="#F3E6E9"><title>6</title></circle>
+<circle cx="577.92" cy="362.75" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="755.96" cy="353.75" r="2.4" fill="#F3E6E9"><title>5</title></circle>
+<circle cx="773.76" cy="351.50" r="2.4" fill="#F3E6E9"><title>6</title></circle>
+<circle cx="791.57" cy="362.75" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="862.78" cy="362.75" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="934.00" cy="293.00" r="2.4" fill="#F3E6E9"><title>32</title></circle>
 <text x="26" y="387" font-size="12" font-weight="500" text-anchor="start" fill="#A7A7B5">2025-12-26</text>
 <text x="934" y="387" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-24</text>
 <text x="26" y="417" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">By weekday</text>
@@ -84,7 +84,7 @@
 <text x="422" y="415" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">We</text>
 <text x="456" y="415" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">18</text>
 <text x="538" y="415" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">Th</text>
-<text x="572" y="415" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">8</text>
+<text x="572" y="415" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">11</text>
 <text x="654" y="415" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">Fr</text>
 <text x="688" y="415" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">3</text>
 <text x="770" y="415" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">Sa</text>
