@@ -1475,9 +1475,13 @@
     [
       "2026-12-24",
       10
+    ],
+    [
+      "2026-12-25",
+      0
     ]
   ],
-  "observed_utc": "2026-12-24",
+  "observed_utc": "2026-12-25",
   "repositories": {
     "GF2-ID-Toolkit": {
       "languages": {
@@ -1500,7 +1504,7 @@
     },
     "RaizeiID": {
       "languages": {
-        "Python": 33266
+        "Python": 50261
       },
       "stars": 0
     },
