@@ -36,10 +36,10 @@
 <rect x="51" y="195" width="97.67" height="3" rx="1.5" fill="#DCC9D0"/>
 <path d="M16 239L344 239" stroke="#514650"/>
 <text x="16" y="273" font-size="18" font-weight="700" text-anchor="start" fill="#DCC9D0">Signal Telemetry</text>
-<text x="344" y="273" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-28</text>
+<text x="344" y="273" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-29</text>
 <path d="M16 288L344 288" stroke="#514650"/>
 <text x="16" y="319" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">Contributions</text>
-<text x="170" y="319" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">60</text>
+<text x="170" y="319" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">61</text>
 <text x="189" y="319" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">Active days</text>
 <text x="343" y="319" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">17</text>
 <text x="16" y="359" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">Source repos</text>
@@ -53,7 +53,7 @@
 <text x="16" y="439" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">Stars</text>
 <text x="170" y="439" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">1</text>
 <text x="189" y="439" font-size="13" font-weight="500" text-anchor="start" fill="#A7A7B5">Last 7 days</text>
-<text x="343" y="439" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">34</text>
+<text x="343" y="439" font-size="18" font-weight="700" text-anchor="end" fill="#E5E8F0">26</text>
 <path d="M16 469L344 469" stroke="#514650"/>
 <text x="16" y="501" font-size="16" font-weight="700" text-anchor="start" fill="#DCC9D0">Weekly contributions</text>
 <text x="344" y="501" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">52 WEEKS</text>
@@ -61,20 +61,22 @@
 <path d="M16 571L344 571" stroke="#514650"/>
 <path d="M16 547L344 547" stroke="#514650"/>
 <path d="M16 523L344 523" stroke="#514650"/>
-<polygon points="16,595 16.00,595.00 22.43,595.00 28.86,595.00 35.29,595.00 41.73,595.00 48.16,595.00 54.59,595.00 61.02,595.00 67.45,595.00 73.88,595.00 80.31,595.00 86.75,595.00 93.18,595.00 99.61,595.00 106.04,590.76 112.47,595.00 118.90,595.00 125.33,595.00 131.76,595.00 138.20,595.00 144.63,595.00 151.06,588.65 157.49,595.00 163.92,595.00 170.35,595.00 176.78,595.00 183.22,595.00 189.65,595.00 196.08,595.00 202.51,580.18 208.94,592.88 215.37,595.00 221.80,595.00 228.24,595.00 234.67,595.00 241.10,595.00 247.53,595.00 253.96,595.00 260.39,595.00 266.82,595.00 273.25,595.00 279.69,571.71 286.12,592.88 292.55,595.00 298.98,595.00 305.41,595.00 311.84,592.88 318.27,595.00 324.71,595.00 331.14,595.00 337.57,595.00 344.00,523.00 344,595" fill="#DCC9D0" fill-opacity=".14"/>
-<polyline points="16.00,595.00 22.43,595.00 28.86,595.00 35.29,595.00 41.73,595.00 48.16,595.00 54.59,595.00 61.02,595.00 67.45,595.00 73.88,595.00 80.31,595.00 86.75,595.00 93.18,595.00 99.61,595.00 106.04,590.76 112.47,595.00 118.90,595.00 125.33,595.00 131.76,595.00 138.20,595.00 144.63,595.00 151.06,588.65 157.49,595.00 163.92,595.00 170.35,595.00 176.78,595.00 183.22,595.00 189.65,595.00 196.08,595.00 202.51,580.18 208.94,592.88 215.37,595.00 221.80,595.00 228.24,595.00 234.67,595.00 241.10,595.00 247.53,595.00 253.96,595.00 260.39,595.00 266.82,595.00 273.25,595.00 279.69,571.71 286.12,592.88 292.55,595.00 298.98,595.00 305.41,595.00 311.84,592.88 318.27,595.00 324.71,595.00 331.14,595.00 337.57,595.00 344.00,523.00" stroke="#DCC9D0" stroke-width="2" stroke-linejoin="round" fill="none"/>
-<circle cx="106.04" cy="590.76" r="2.4" fill="#F3E6E9"><title>2</title></circle>
-<circle cx="151.06" cy="588.65" r="2.4" fill="#F3E6E9"><title>3</title></circle>
-<circle cx="202.51" cy="580.18" r="2.4" fill="#F3E6E9"><title>7</title></circle>
-<circle cx="208.94" cy="592.88" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="279.69" cy="571.71" r="2.4" fill="#F3E6E9"><title>11</title></circle>
-<circle cx="286.12" cy="592.88" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="311.84" cy="592.88" r="2.4" fill="#F3E6E9"><title>1</title></circle>
-<circle cx="344.00" cy="523.00" r="2.4" fill="#F3E6E9"><title>34</title></circle>
-<text x="16" y="617" font-size="12" font-weight="500" text-anchor="start" fill="#A7A7B5">2025-12-30</text>
-<text x="344" y="617" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-28</text>
+<polygon points="16,595 16.00,595.00 22.43,595.00 28.86,595.00 35.29,595.00 41.73,595.00 48.16,595.00 54.59,595.00 61.02,595.00 67.45,595.00 73.88,595.00 80.31,595.00 86.75,595.00 93.18,595.00 99.61,595.00 106.04,589.46 112.47,595.00 118.90,595.00 125.33,595.00 131.76,595.00 138.20,595.00 144.63,592.23 151.06,589.46 157.49,595.00 163.92,595.00 170.35,595.00 176.78,595.00 183.22,595.00 189.65,595.00 196.08,595.00 202.51,575.62 208.94,592.23 215.37,595.00 221.80,595.00 228.24,595.00 234.67,595.00 241.10,595.00 247.53,595.00 253.96,595.00 260.39,595.00 266.82,595.00 273.25,595.00 279.69,564.54 286.12,592.23 292.55,595.00 298.98,595.00 305.41,595.00 311.84,592.23 318.27,595.00 324.71,595.00 331.14,595.00 337.57,570.08 344.00,523.00 344,595" fill="#DCC9D0" fill-opacity=".14"/>
+<polyline points="16.00,595.00 22.43,595.00 28.86,595.00 35.29,595.00 41.73,595.00 48.16,595.00 54.59,595.00 61.02,595.00 67.45,595.00 73.88,595.00 80.31,595.00 86.75,595.00 93.18,595.00 99.61,595.00 106.04,589.46 112.47,595.00 118.90,595.00 125.33,595.00 131.76,595.00 138.20,595.00 144.63,592.23 151.06,589.46 157.49,595.00 163.92,595.00 170.35,595.00 176.78,595.00 183.22,595.00 189.65,595.00 196.08,595.00 202.51,575.62 208.94,592.23 215.37,595.00 221.80,595.00 228.24,595.00 234.67,595.00 241.10,595.00 247.53,595.00 253.96,595.00 260.39,595.00 266.82,595.00 273.25,595.00 279.69,564.54 286.12,592.23 292.55,595.00 298.98,595.00 305.41,595.00 311.84,592.23 318.27,595.00 324.71,595.00 331.14,595.00 337.57,570.08 344.00,523.00" stroke="#DCC9D0" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="106.04" cy="589.46" r="2.4" fill="#F3E6E9"><title>2</title></circle>
+<circle cx="144.63" cy="592.23" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="151.06" cy="589.46" r="2.4" fill="#F3E6E9"><title>2</title></circle>
+<circle cx="202.51" cy="575.62" r="2.4" fill="#F3E6E9"><title>7</title></circle>
+<circle cx="208.94" cy="592.23" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="279.69" cy="564.54" r="2.4" fill="#F3E6E9"><title>11</title></circle>
+<circle cx="286.12" cy="592.23" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="311.84" cy="592.23" r="2.4" fill="#F3E6E9"><title>1</title></circle>
+<circle cx="337.57" cy="570.08" r="2.4" fill="#F3E6E9"><title>9</title></circle>
+<circle cx="344.00" cy="523.00" r="2.4" fill="#F3E6E9"><title>26</title></circle>
+<text x="16" y="617" font-size="12" font-weight="500" text-anchor="start" fill="#A7A7B5">2025-12-31</text>
+<text x="344" y="617" font-size="12" font-weight="500" text-anchor="end" fill="#A7A7B5">2026-12-29</text>
 <text x="39.42857142857143" y="645" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">Mo</text>
-<text x="39.42857142857143" y="663" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">4</text>
+<text x="39.42857142857143" y="663" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">5</text>
 <text x="86.28571428571429" y="645" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">Tu</text>
 <text x="86.28571428571429" y="663" font-size="14" font-weight="500" text-anchor="middle" fill="#E5E8F0">10</text>
 <text x="133.14285714285714" y="645" font-size="13" font-weight="500" text-anchor="middle" fill="#A7A7B5">We</text>
