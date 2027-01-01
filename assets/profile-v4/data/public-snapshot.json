@@ -1474,10 +1474,14 @@
     ],
     [
       "2026-12-31",
+      1
+    ],
+    [
+      "2027-01-01",
       0
     ]
   ],
-  "observed_utc": "2026-12-31",
+  "observed_utc": "2027-01-01",
   "repositories": {
     "GF2-ID-Toolkit": {
       "languages": {
